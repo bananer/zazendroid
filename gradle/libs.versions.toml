@@ -14,7 +14,7 @@ datastorePreferences = "1.3.0"
 okhttp = "5.5.1"
 kotlinxSerializationJson = "1.12.0"
 room = "2.8.5"
-ksp = "2.3.12"
+ksp = "2.3.14"
 coroutinesTest = "1.11.0"
 
 [libraries]
